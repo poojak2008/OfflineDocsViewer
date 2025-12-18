@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "title": "Communication Skills",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  },
+  {
+    "id": 2,
+    "title": "Pass By Value and Pass By reference Exercise",
+    "type": "PDF",
+    "url": "Pass By Value and Pass By reference Exercise and References",
+    "isRestricted": true
+  },
+  {
+    "id": 3,
+    "title": "UITableView Optimization Techniques",
+    "type": "WEB",
+    "url": "https://developer.apple.com/documentation/uikit/uitableview",
+    "isRestricted": false
+  },
+  {
+    "id": 4,
+    "title": "iOS Task 1",
+    "type": "PDF",
+    "url": "iOS Task 1",
+    "isRestricted": true
+  },
+  {
+    "id": 5,
+    "title": "iOS Task 2",
+    "type": "PDF",
+    "url": "iOS Task 2",
+    "isRestricted": false
+  },
+  {
+    "id": 6,
+    "title": "iOS Task 3",
+    "type": "PDF",
+    "url": "iOS Task 3",
+    "isRestricted": false
+  },
+  {
+    "id": 7,
+    "title": "iOS Task 4",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 8,
+    "title": "iOS_Evaluation_Test",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": true
+  },
+  {
+    "id": 9,
+    "title": "Main concepts",
+    "type": "PDF",
+    "url": "Main concepts",
+    "isRestricted": false
+  },
+  {
+    "id": 10,
+    "title": "SutiSoft iOS Interview (1)",
+    "type": "PDF",
+    "url": "SutiSoft iOS Interview (1)",
+    "isRestricted": true
+  },
+  {
+    "id": 11,
+    "title": "WKWebView Integration Guide",
+    "type": "WEB",
+    "url": "https://developer.apple.com/documentation/webkit/wkwebview",
+    "isRestricted": false
+  },
+  {
+    "id": 12,
+    "title": "PDF Handling in iOS",
+    "type": "PDF",
+    "url": "Pass By Value and Pass By reference Exercise and References",
+    "isRestricted": false
+  },
+  {
+    "id": 13,
+    "title": "Offline App Design Strategies",
+    "type": "PDF",
+    "url": "Assignment",
+    "isRestricted": true
+  },
+  {
+    "id": 14,
+    "title": "UserDefaults Best Practices",
+    "type": "WEB",
+    "url": "https://developer.apple.com/documentation/foundation/userdefaults",
+    "isRestricted": false
+  },
+  {
+    "id": 15,
+    "title": "iOS Navigation Patterns",
+    "type": "PDF",
+    "url": "Pass By Value and Pass By reference Exercise and References",
+    "isRestricted": false
+  },
+  {
+    "id": 16,
+    "title": "UITableView Optimization Techniques",
+    "type": "WEB",
+    "url": "https://developer.apple.com/documentation/uikit/uitableview",
+    "isRestricted": true
+  },
+  {
+    "id": 17,
+    "title": "UICollectionView Layout Guide",
+    "type": "PDF",
+    "url": "Assignment",
+    "isRestricted": false
+  },
+  {
+    "id": 18,
+    "title": "iOS Debugging Tools Overview",
+    "type": "WEB",
+    "url": "https://developer.apple.com/xcode/",
+    "isRestricted": false
+  },
+  {
+    "id": 19,
+    "title": "Network Error Handling in iOS",
+    "type": "PDF",
+    "url": "Pass By Value and Pass By reference Exercise and References",
+    "isRestricted": true
+  },
+  {
+    "id": 20,
+    "title": "Secure Storage in iOS Apps",
+    "type": "PDF",
+    "url": "Assignment",
+    "isRestricted": false
+  },
+  {
+    "id": 21,
+    "title": "iOS Accessibility Guidelines",
+    "type": "WEB",
+    "url": "https://developer.apple.com/accessibility/",
+    "isRestricted": false
+  },
+  {
+    "id": 22,
+    "title": "Swift Error Handling Explained",
+    "type": "PDF",
+    "url": "iOS Task 1",
+    "isRestricted": true
+  },
+  {
+    "id": 23,
+    "title": "Protocol Oriented Programming",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 24,
+    "title": "iOS App Security Best Practices",
+    "type": "WEB",
+    "url": "https://developer.apple.com/security/",
+    "isRestricted": true
+  },
+  {
+    "id": 25,
+    "title": "Code Signing and Provisioning",
+    "type": "PDF",
+    "url": "iOS Task 1",
+    "isRestricted": false
+  },
+  {
+    "id": 26,
+    "title": "Design Patterns in iOS",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 27,
+    "title": "MVC vs MVVM Comparison",
+    "type": "PDF",
+    "url": "iOS Task 1",
+    "isRestricted": true
+  },
+  {
+    "id": 28,
+    "title": "SwiftUI vs UIKit Overview",
+    "type": "WEB",
+    "url": "https://developer.apple.com/xcode/swiftui/",
+    "isRestricted": false
+  },
+  {
+    "id": 29,
+    "title": "App Store Submission Checklist",
+    "type": "PDF",
+    "url": "iOS Task 1",
+    "isRestricted": false
+  },
+  {
+    "id": 30,
+    "title": "iOS Performance Optimization",
+    "type": "WEB",
+    "url": "https://developer.apple.com/documentation/xcode/improving_your_app_s_performance",
+    "isRestricted": true
+  },
+  {
+    "id": 31,
+    "title": "iOS Application Architecture Handbook",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 32,
+    "title": "Swift Coding Standards and Style Guide",
+    "type": "PDF",
+    "url": "https://www.africau.edu/images/default/sample",
+    "isRestricted": false
+  },
+  {
+    "id": 33,
+    "title": "Understanding Auto Layout Constraints",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": true
+  },
+  {
+    "id": 34,
+    "title": "Memory Leak Detection in iOS Apps",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 35,
+    "title": "Threading and Concurrency",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": true
+  },
+  {
+    "id": 36,
+    "title": "Building Offline-First iOS Applications",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 37,
+    "title": "Effective Error Handling in Swift",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 38,
+    "title": "Secure Authentication Techniques for iOS",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": true
+  },
+  {
+    "id": 39,
+    "title": "iOS Data Persistence Strategies",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 40,
+    "title": "Optimizing Table View Performance",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 41,
+    "title": "Advanced Navigation Controller Usage",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": true
+  },
+  {
+    "id": 42,
+    "title": "Handling Large Data Sets in iOS",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 43,
+    "title": "Accessibility Implementation Guide",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 44,
+    "title": "Designing Scalable iOS Apps",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": true
+  },
+  {
+    "id": 45,
+    "title": "Background Tasks and App Extensions",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 46,
+    "title": "iOS Crash Analysis and Reporting",
+    "type": "PDF",
+    "url": "iOS Task 4",
+    "isRestricted": false
+  },
+  {
+    "id": 47,
+    "title": "Power Consumption Optimization on iOS",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": true
+  },
+  {
+    "id": 48,
+    "title": "App Localization and Internationalization",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 49,
+    "title": "Push Notification Architecture Guide",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": true
+  },
+  {
+    "id": 50,
+    "title": "Code Review Best Practices for iOS Teams",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 51,
+    "title": "Managing App State Transitions",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  },
+  {
+    "id": 52,
+    "title": "Dependency Injection in iOS",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": true
+  },
+  {
+    "id": 53,
+    "title": "Handling Deep Links in iOS Applications",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  },
+  {
+    "id": 54,
+    "title": "iOS Logging and Monitoring Strategies",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 55,
+    "title": "Enterprise iOS App Deployment Guide",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": true
+  },
+  {
+    "id": 56,
+    "title": "Version Control Workflows for iOS Projects",
+    "type": "PDF",
+    "url": "iOS_Evaluation_Test",
+    "isRestricted": false
+  },
+  {
+    "id": 57,
+    "title": "Testing Strategies for iOS Applications",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  },
+  {
+    "id": 58,
+    "title": "Handling Device Orientation Changes",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": true
+  },
+  {
+    "id": 59,
+    "title": "iOS Feature Flag Implementation",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  },
+  {
+    "id": 60,
+    "title": "App Analytics and User Tracking Overview",
+    "type": "PDF",
+    "url": "Communication Skills",
+    "isRestricted": false
+  }
+]
